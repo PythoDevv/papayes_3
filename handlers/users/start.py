@@ -1284,27 +1284,23 @@ async def jsonnn(message: Message):
 @dp.message_handler(text=['ℹ️ О нас', 'ℹ️ Biz haqimizda'])
 async def show_menu5(message: Message):
     lang = users[message.from_user.id].get('lang')
-    photo = InputFile("papayes.jpg")
+    photo = InputFile("papayes.png")
     text_uz = f"☎ Aloqa markazi 👇\n" \
               f"1)+998935717673\n" \
-              f"2)+998977087528\n" \
-              f"3)+998712947528\n" \
               f"<b>🧑🏻‍💻Admin: </b> <a href='tg://user?id=1858302506'>" \
               f"M U R A N O</a>\n" \
-              f"🕒 Ish vaqti:08:00 – 03:00\nBesharik ko'chasi, Тошкент\n🛵 Yetgazib berish\n" \
+              f"🕒 Ish vaqti:08:00 – 03:00\nNomdanak mfy Nomdanak 1uy\n🛵 Yetgazib berish\n" \
               f"Manzilimiz 👇"
     text_ru = f"☎ Единый call центр 👇\n" \
               f"1)+998935717673\n" \
-              f"2)+998977087528\n" \
-              f"3)+998712947528\n" \
               f"<b>🧑🏻‍💻Admin: </b> <a href='tg://user?id=1858302506'>" \
               f"M U R A N O</a>\n" \
-              f"🕒 Режим работы:08:00 – 03:00\nBesharik ko'chasi, Тошкент\n🛵 доставка\n" \
+              f"🕒 Режим работы:08:00 – 03:00\nNomdanak mfy Nomdanak 1uy\n🛵 доставка\n" \
               f"Наше место нахождения 👇"
 
     if lang == 'uzb':
         await message.answer_photo(photo=photo, parse_mode=ParseMode.HTML, caption=text_uz)
-        await message.answer_location(41.287439371614106, 69.34712096931653)
+        await message.answer_location(41.244073, 69.28298)
     else:
         await message.answer_photo(photo=photo, parse_mode='HTML', caption=text_ru)
-        await message.answer_location(41.287439371614106, 69.34712096931653)
+        await message.answer_location(41.244073, 69.28298)
